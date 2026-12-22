@@ -17,3 +17,15 @@ With phase B shifted from −120° to −108°, the three RMS readings stay equa
 - [Check a CSV export](https://github.com/ronankinavaneethkishore/phasorbench/blob/main/docs/regression.md) against expected values in a repeatable test.
 
 The project is an educational prototype developed with AI assistance. I welcome independently calculated examples and anonymised simulator exports, especially cases where the result differs from what you expected.
+
+
+## More electrical engineering labs
+
+Download a project as a ZIP, extract it and open `index.html` to try the examples offline. Each lab includes source code and automated tests.
+
+- [TraceForge](https://github.com/ronankinavaneethkishore/traceforge) — Three-phase waveform generator for repeatable voltage dip and harmonic experiments with PhasorBench.
+- [RoomReplay](https://github.com/ronankinavaneethkishore/roomreplay) — Classroom occupancy, lighting and fan control simulator with sensor fault replay.
+- [MeshSlate](https://github.com/ronankinavaneethkishore/meshslate) — AC circuit solver with modified nodal analysis and frequency sweeps.
+- [LoopCanvas](https://github.com/ronankinavaneethkishore/loopcanvas) — PID control simulator with saturation, delay and integrator clamping.
+- [ScanSketch](https://github.com/ronankinavaneethkishore/scansketch) — PLC scan simulator with timer, counter and binary signal traces.
+- [DispatchLite](https://github.com/ronankinavaneethkishore/dispatchlite) — Battery scheduling simulator for comparing tariffs and storage losses.
